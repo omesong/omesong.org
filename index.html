@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ome Song: open-source Cantonese &amp; multilingual AI music engineering</title>
+<meta name="description" content="Open-source Cantonese 0243 real-ear tone diagnosis, 4-window targeted repaint, auto LilyPond Chinese sheet music, 0% GPU 1080p karaoke MV, and 100-point song quality scoring.">
+<link rel="canonical" href="https://omesong.org/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ome Song: open-source Cantonese &amp; multilingual AI music engineering">
+<meta property="og:description" content="Real-ear Cantonese 0243 tone QA, 4-window repaint, auto MIDI + LilyPond PDF sheet music, and 0% GPU 1080p karaoke MV.">
+<meta property="og:url" content="https://omesong.org/">
+<style>
+  :root {
+    --fg:#1d1f21; --muted:#5f6368; --bg:#fbfaf7; --card:#ffffff;
+    --line:#e4e1d9; --accent:#9a5b13; --accent-soft:#f7efe4;
+    --code:#f3f1ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg:#e8e6e1; --muted:#a3a09a; --bg:#12151c; --card:#1a1f2b;
+      --line:#2b3446; --accent:#f0b35a; --accent-soft:#282115;
+      --code:#1e2636;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.62 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 800px; margin: 0 auto; padding: 52px 22px 84px; }
+  h1 { font-size: 2.4rem; margin: 0 0 8px; letter-spacing: -0.025em; }
+  h2 { font-size: 1.3rem; margin: 44px 0 12px; letter-spacing: -0.01em; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin: 10px 0 18px; }
+  .badge { display:inline-block; font-size:.8rem; border:1px solid var(--line); border-radius:99px; padding:2px 11px; color:var(--muted); background:var(--card); }
+  .badge.accent { color:var(--accent); border-color:var(--accent); background:var(--accent-soft); }
+  .tag { color: var(--muted); font-size: 1.12rem; margin: 0 0 24px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin: 18px 0 28px; }
+  .btn { display:inline-block; padding:8px 16px; border-radius:8px; font-size:.95rem; font-weight:500; text-decoration:none; border:1px solid var(--line); color:var(--fg); background:var(--card); }
+  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  @media (prefers-color-scheme: dark) { .btn.primary { color:#12151c; } }
+  pre, code { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: .9em; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; }
+  .install { position:relative; background: var(--card); border:1px solid var(--line); border-radius: 10px; padding: 15px 68px 15px 18px; margin: 10px 0 8px; overflow-x:auto; }
+  .install pre { margin:0; white-space: pre; }
+  .install button { position:absolute; top:10px; right:10px; font:inherit; font-size:.8rem; padding:3px 10px; border:1px solid var(--line); background:var(--bg); color:var(--fg); border-radius:6px; cursor:pointer; }
+  .grid-2 { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 14px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .card h3 { margin:0 0 8px; font-size:1.05rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; margin: 10px 0 14px; }
+  th, td { text-align:left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ome Song</h1>
+  <div class="badges">
+    <span class="badge accent">v0.1.0</span>
+    <span class="badge">Apache-2.0</span>
+    <span class="badge">Cantonese 0243 Real-Ear QA</span>
+    <span class="badge">Zero Whisper Hallucination</span>
+  </div>
+  <p class="tag">Open-source Cantonese &amp; multilingual AI music engineering factory: real-ear 0243 tone-melody diagnosis, 4-window targeted repaint, auto LilyPond Chinese sheet music, and 0% GPU 1080p karaoke MV.</p>
+  <div class="cta-row">
+    <a class="btn primary" href="https://github.com/omesong/omesong">GitHub: omesong/omesong</a>
+    <a class="btn" href="https://github.com/lamellar26/lamellar-pack-omesong">Lamellar Plate (Pure Python)</a>
+    <a class="btn" href="https://music.bibleome.com/omesong/psalm1_12_v3/">Flagship Showcase (Live Audio + PDF + MV)</a>
+    <a class="btn" href="https://lamellar.org/omesong/">Lamellar Docs</a>
+  </div>
+
+  <h2>Quickstart</h2>
+  <div class="install"><pre id="cmd-core">pip install omesong
+omesong poetics --lyrics examples/psalm01_hk_ballad/lyrics.txt --mood trust
+omesong score --lyrics examples/psalm01_hk_ballad/lyrics.txt --midi examples/psalm01_hk_ballad/song.mid --mp3 examples/psalm01_hk_ballad/song.mp3</pre><button onclick="copyCmd('cmd-core', this)">copy</button></div>
+
+  <div class="install"><pre id="cmd-audio">pip install "omesong[audio]"
+omesong diagnose --mp3 my_song.mp3 --lyrics my_lyrics.txt
+omesong sheet --mp3 my_song.mp3 --lyrics my_lyrics.txt --out-dir ./sheet
+omesong mv --mp3 my_song.mp3 --lyrics my_lyrics.txt --out-mp4 my_mv.mp4</pre><button onclick="copyCmd('cmd-audio', this)">copy</button></div>
+
+  <h2>Dual-Track Open-Core Architecture</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3><a href="https://github.com/omesong/omesong">omesong/omesong</a> (Main Factory)</h3>
+      <p>Full CLI (<code>diagnose</code>, <code>repaint</code>, <code>stems</code>, <code>sheet</code>, <code>mv</code>, <code>produce</code>, <code>publish</code>) for any Suno, Udio, ACE-Step, or human vocal recording.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/lamellar26/lamellar-pack-omesong">lamellar-pack-omesong</a> (Armor Plate)</h3>
+      <p>Lightweight pure-Python + NumPy + PyYAML scoring &amp; Poetics plate (&lt; 1 MB, 0% GPU) for <a href="https://lamellar.org/">Lamellar</a> agents and CI pipelines.</p>
+    </div>
+  </div>
+
+  <h2>Engineering Guarantees</h2>
+  <table>
+    <tr><th>Subsystem</th><th>What Ome Song Enforces</th></tr>
+    <tr><td><strong>KL01&ndash;KL07 Hard Kill-Lines</strong></td><td>Pluggable 5-gram anti-copy, Traditional zh-HK hygiene, vocal compass G3&ndash;E5, honest real-ear 0243 &ge;72% &amp; inversion &le;25%, tail RMS &le;-30dB, and ending vocal buffer &ge;2.5s.</td></tr>
+    <tr><td><strong>20-pt Poetics Pre-Gate</strong></td><td>Scene &amp; shot flow (5), rhetoric &amp; zero-cliche (5), emotional arc fidelity (5), and quotable epigram hook (5) before audio synthesis.</td></tr>
+    <tr><td><strong>Auto Sheet Music &amp; 1080p MV</strong></td><td>HTDemucs stem reuse + Meta MMS_FA 300M CTC Viterbi 20ms forced alignment + surgical score refiner + LilyPond Traditional Chinese PDF + pure-CPU FFmpeg karaoke MV.</td></tr>
+  </table>
+
+  <h2>Ecosystem</h2>
+  <p>
+    Independent brand: <a href="https://omesong.org">omesong.org</a> (<a href="https://github.com/omesong">github.com/omesong</a>) &middot;
+    Powered by <a href="https://lamellar.org">lamellar.org</a> (<a href="https://github.com/lamellar26/lamellar-pack-omesong">lamellar-pack-omesong</a>) &middot;
+    Flagship Showcase: <a href="https://music.bibleome.com">music.bibleome.com</a> (<a href="https://bibleome.org">bibleome.org</a>).
+  </p>
+
+  <footer>
+    <span>Ome Song &middot; Apache-2.0</span>
+    <span><a href="https://github.com/omesong/omesong">GitHub</a> &middot; <a href="https://lamellar.org/omesong/">Lamellar Plate</a> &middot; <a href="https://music.bibleome.com">Showcase</a></span>
+  </footer>
+</main>
+<script>
+function copyCmd(id, btn) {
+  navigator.clipboard.writeText(document.getElementById(id).textContent);
+  btn.textContent = 'copied';
+  setTimeout(() => { btn.textContent = 'copy'; }, 1600);
+}
+</script>
+</body>
+</html>
