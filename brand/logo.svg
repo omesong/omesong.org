@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15253A"/>
+      <stop offset="100%" stop-color="#0F1B2D"/>
+    </linearGradient>
+    <linearGradient id="goldA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7C95B"/>
+      <stop offset="100%" stop-color="#D4841D"/>
+    </linearGradient>
+    <linearGradient id="cyanA" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgA)"/>
+  <!-- Horizontal acoustic DNA rungs -->
+  <line x1="42" y1="34" x2="86" y2="34" stroke="#F7C95B" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  <line x1="50" y1="49" x2="78" y2="49" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="4" stroke-linecap="round"/>
+  <line x1="50" y1="79" x2="78" y2="79" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="4" stroke-linecap="round"/>
+  <line x1="42" y1="94" x2="86" y2="94" stroke="#F7C95B" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  <!-- Double helix soundwave strands -->
+  <path d="M 36 24 C 36 52, 92 76, 92 104" fill="none" stroke="url(#goldA)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 92 24 C 92 52, 36 76, 36 104" fill="none" stroke="url(#cyanA)" stroke-width="10" stroke-linecap="round"/>
+  <!-- Resonance nodes at center & ends -->
+  <circle cx="64" cy="64" r="6" fill="#FFFFFF"/>
+</svg>
