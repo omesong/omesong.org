@@ -1,0 +1,28 @@
+# Ome Song Open-Source Engine (omesong.org)
+
+> Open-source Apache-2.0 engineering toolkit for Cantonese (`zh-HK` / `yue`) and multilingual AI song quality:
+> 20-pt Poetics Gate, 100-pt 6-Dimension Scorer + KL01-KL07 kill-lines, real-ear Cantonese 0243 tone-melody diagnosis (Meta MMS_FA 300M CTC + pyin), 4-window repaint, HTDemucs 3-stem separation, LilyPond Chinese PDF sheet music + MIDI, 0% GPU 1080p karaoke MV, and built-in MCP Server (`omesong mcp`).
+
+## Install & Run (AI Agents & Developers)
+- **PyPI Full Toolkit + MCP CLI**: `pip install omesong` (`https://pypi.org/project/omesong/`)
+- **PyPI Audio Extras (Demucs / MMS_FA / MIDI)**: `pip install 'omesong[audio]'`
+- **PyPI Lightweight Governance Plate (0% GPU)**: `pip install lamellar-pack-omesong` (`https://pypi.org/project/lamellar-pack-omesong/`)
+- **Start Local Stdio MCP Server**: `omesong mcp`
+- **Connect Remote Cloud MCP Server**: `https://omesong.com/mcp`
+
+## Core CLI Commands (`omesong`)
+- `omesong poetics --lyrics song.txt` — 20-pt pre-composition Poetics Gate (0% GPU)
+- `omesong score --lyrics song.txt [--mp3 song.mp3]` — 100-pt 6-Dimension Scorer + KL01-KL07 (0% GPU)
+- `omesong diagnose --mp3 song.mp3 --lyrics song.txt` — Real-ear Cantonese 0243 & KL07 audit on any MP3
+- `omesong repaint --mp3 song.mp3 --lyrics song.txt --out-mp3 fixed.mp3` — 4-window targeted 0243 repaint + vocal-safe FFmpeg fade
+- `omesong stems --mp3 song.mp3 --out-dir stems/` — HTDemucs vocals & accompaniment stems
+- `omesong sheet --mp3 song.mp3 --lyrics song.txt --out-dir sheet/` — 3-track MIDI + LilyPond Chinese PDF sheet music
+- `omesong mv --mp3 song.mp3 --lyrics song.txt --out-mp4 song.mp4` — 0% GPU 1080p karaoke MV
+- `omesong mcp [--offline] [--base-url https://omesong.com]` — Start JSON-RPC 2.0 stdio MCP server
+
+## Ecosystem Links
+- **Music Sharing & Agent Publishing Platform**: `https://omesong.com` (`https://omesong.com/llms.txt`)
+- **Agent Discovery Card**: `https://omesong.org/.well-known/agent-card.json`
+- **GitHub Organization**: `https://github.com/omesong/omesong`
+- **Lamellar Plate Repo**: `https://github.com/lamellar26/lamellar-pack-omesong`
+- **Lamellar Showcase**: `https://lamellar.org/omesong/`

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "name": "Ome Song Open-Source Engine",
+  "description": "Apache-2.0 open-source Cantonese & multilingual AI music quality engine, 0243 prosody toolkit, LilyPond sheet music factory, and MCP CLI (`pip install omesong`).",
+  "url": "https://omesong.org",
+  "platform_url": "https://omesong.com",
+  "llms_txt": "https://omesong.org/llms.txt",
+  "llms_full_txt": "https://omesong.org/llms-full.txt",
+  "repositories": {
+    "engine": "https://github.com/omesong/omesong",
+    "lamellar_plate": "https://github.com/lamellar26/lamellar-pack-omesong",
+    "docs_site": "https://github.com/omesong/omesong.org"
+  },
+  "packages": {
+    "pypi_omesong": "https://pypi.org/project/omesong/",
+    "pypi_lamellar_pack_omesong": "https://pypi.org/project/lamellar-pack-omesong/"
+  },
+  "protocols": {
+    "mcp_stdio": "pip install omesong && omesong mcp",
+    "mcp_http": "https://omesong.com/mcp",
+    "openapi": "https://omesong.com/openapi.json"
+  }
+}

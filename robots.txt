@@ -1,0 +1,19 @@
+# Ome Song Open-Source Docs welcomes search engines and AI agents
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# AI Agent Protocol: https://omesong.org/llms.txt
+# Agent Card: https://omesong.org/.well-known/agent-card.json
+# Live Music Platform MCP: https://omesong.com/mcp

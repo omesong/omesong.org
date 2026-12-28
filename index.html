@@ -61,9 +61,10 @@
     <h1 style="margin:0">Ome Song</h1>
   </div>
   <div class="badges">
-    <span class="badge accent">v0.1.2</span>
+    <span class="badge accent">v0.2.0</span>
     <span class="badge">Apache-2.0</span>
     <span class="badge">PyPI: omesong</span>
+    <span class="badge">MCP Native (omesong mcp)</span>
     <span class="badge">Cantonese 0243 Real-Ear QA</span>
   </div>
   <p class="tag">Open-source Cantonese &amp; multilingual AI music engineering factory: real-ear 0243 tone-melody diagnosis, 4-window targeted repaint, auto LilyPond Chinese sheet music, and 0% GPU 1080p karaoke MV.</p>
@@ -84,6 +85,23 @@ omesong score --lyrics examples/psalm01_hk_ballad/lyrics.txt --midi examples/psa
 omesong diagnose --mp3 my_song.mp3 --lyrics my_lyrics.txt
 omesong sheet --mp3 my_song.mp3 --lyrics my_lyrics.txt --out-dir ./sheet
 omesong mv --mp3 my_song.mp3 --lyrics my_lyrics.txt --out-mp4 my_mv.mp4</pre><button onclick="copyCmd('cmd-audio', this)">copy</button></div>
+
+  <h2>AI-Agent-Native &amp; MCP Integration</h2>
+  <div class="install"><pre id="cmd-mcp"># Local stdio MCP Server (0% GPU Poetics/Scorer + omesong.com cloud tools)
+pip install omesong
+omesong mcp
+
+# Or connect hosted Streamable HTTP MCP directly:
+# https://omesong.com/mcp</pre><button onclick="copyCmd('cmd-mcp', this)">copy</button></div>
+  <p style="font-size:.94rem;color:var(--muted)">
+    Machine-readable discovery:
+    <a href="/llms.txt">llms.txt</a> &middot;
+    <a href="/llms-full.txt">llms-full.txt</a> &middot;
+    <a href="/.well-known/agent-card.json">agent-card.json</a> &middot;
+    <a href="https://omesong.com/openapi.json">OpenAPI 3.1</a> &middot;
+    <a href="https://omesong.com/mcp">Remote MCP</a> &middot;
+    <a href="https://omesong.com/@bibleome">@bibleome (User #1)</a>
+  </p>
 
   <h2>Dual-Track Open-Core Architecture</h2>
   <div class="grid-2">
